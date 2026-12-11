@@ -3,7 +3,7 @@
 const reading = {
   deviceId: 'esp32-01',                                        // 設備編號
   location: '3F-教室A',                                        // 設備安裝位置
-  temperature: Number((20 + Math.random() * 10).toFixed(1)),   // 20.0–30.0 °C:random() 產生 0~1 小數點
+  temperature: Number((17 + Math.random() * 10).toFixed(2)),   // 20.0–30.0 °C:random() 產生 0~1 小數點
   humidity: Number((40 + Math.random() * 30).toFixed(1)),      // 40.0–70.0 %
   ts: new Date().toISOString(),                                // UTC 時間戳記
 };
