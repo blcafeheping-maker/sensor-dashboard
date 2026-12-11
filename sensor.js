@@ -1,4 +1,5 @@
 // sensor.js：產生一筆模擬的溫濕度資料，並以 JSON 印出
+// This is a Jave Script file.
 const reading = {
   deviceId: 'esp32-01',                                        // 設備編號
   location: '3F-教室A',                                        // 設備安裝位置
